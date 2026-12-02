@@ -105,6 +105,12 @@ Here are some science communication projections I had to privilege to collobrate
 
 ## Science Outreach
 
+#### [Sea & Learn](https://www.seaandlearn.org/brandon-sosa), Saba (October 2026)
+
+I was honored to be invited by Sea & Learn to bring reef grazer science to the island community of Saba. Kids got up close with *Diadema antillarum*, the long-spined sea urchin, during a tide pool session. Divers played "grazer bingo" to spot herbivores on the reef. I also gave a community presentation, *Restoring the Reef's Lawnmowers: Culturing Grazers, Valuing Recovery, and Modeling Success*, on how grazers support reef recovery and how that connects to the restoration work already underway on Saba.
+
+{{< video https://www.youtube.com/watch?v=x-BP3Ii-sjA width="100%" height="450" >}}
+
 Beyond social media, I engage in science communication through:
 
 - **Public Presentations** — Sharing research findings with community groups and stakeholders
