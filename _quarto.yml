@@ -25,6 +25,10 @@ website:
         href: https://bsky.app/profile/eco-sosa.bsky.social
         text: BlueSky
         target: _blank
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=dnuocMsAAAAJ&hl=en
+        text: Google Scholar
+        target: _blank
       - icon: github
         href: https://github.com/eco-sosa
         target: _blank

@@ -10,6 +10,9 @@ about:
     - icon: link
       text: BlueSky
       href: https://bsky.app/profile/eco-sosa.bsky.social
+    - icon: mortarboard-fill
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=dnuocMsAAAAJ&hl=en
     - icon: github
       text: GitHub
       href: https://github.com/eco-sosa
