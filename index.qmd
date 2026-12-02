@@ -1,6 +1,6 @@
 ---
 title: "Brandon Sosa"
-subtitle: "PhD Candidate, Florida International Univerisity"
+subtitle: "Postdoctoral Associate, Florida International University"
 image: images/profile.jpg
 about:
   template: trestles
@@ -31,7 +31,7 @@ about:
 
 :::
 
-I'm Brandon Sosa am a PhD candidate in the [Tropical Fish Ecology Lab](https://www.tropicalfishecologylab.com/). 
+I'm Brandon Sosa, a postdoctoral associate in the [Tropical Fish Ecology Lab](https://www.tropicalfishecologylab.com/) at FIU's Institute of Environment. 
 
 My research bridges ecological fieldwork, economic valuation, and dynamic modeling to support large-scale reef recovery, in the Florida Keys. I focus on the practical use of marine grazers like urchins and crabs to reduce algae and boost reef restoration success.
 
@@ -66,14 +66,18 @@ Back at Purdue, I worked as a research technician in the [Höök Lab](https://we
 
 ### Current Research at FIU
 
+As a postdoctoral associate, I work on an EPA-funded synthesis of coral restoration in the Florida Keys in partnership with I.CARE, a Florida Keys nonprofit. We are compiling coral outplanting data for a meta-analysis and co-designing COMPASS, a decision support tool to help practitioners choose which coral species to outplant at which sites.
+
+### Ph.D. at FIU
+
 ![](images/drone_above_reef.jpg){.section-image style="width: 100%; max-width: 600px; height: 300px; object-fit: cover; border-radius: 12px; margin: 1.5em auto; display: block; box-shadow: 0 6px 20px rgba(0,0,0,0.1);"}
 
-Today, I'm pursuing a Ph.D. in Natural Resource Science and Management at [Florida International University](https://environment.fiu.edu/index.html), blending ecological research with economic and social insight. I was mentored by [Dr. Mark Butler](https://scholar.google.com/citations?user=oAfxdvAAAAAJ&hl=en) [{{< fa brands google-scholar >}}](https://scholar.google.com/citations?user=oAfxdvAAAAAJ&hl=en), whose pioneering work in marine invertebrate ecology shaped my academic foundation. I am now co-advised by:
+I earned my Ph.D. in Earth System Science, with a concentration in Natural Resource Science and Management, at [Florida International University](https://environment.fiu.edu/index.html), blending ecological research with economic and social insight. I was mentored by [Dr. Mark Butler](https://scholar.google.com/citations?user=oAfxdvAAAAAJ&hl=en) [{{< fa brands google-scholar >}}](https://scholar.google.com/citations?user=oAfxdvAAAAAJ&hl=en), whose pioneering work in marine invertebrate ecology shaped my academic foundation. I was co-advised by:
 
 - **[Dr. Mahadev Bhat](https://myweb.fiu.edu/bhatm/)** [{{< fa brands google-scholar >}}](https://scholar.google.com/citations?user=x_x02YwAAAAJ&hl=en) - Environmental economist focused on natural resource management
 - **[Dr. Alastair Harborne](https://case.fiu.edu/about/directory/profiles/harborne-alastair.html)** [{{< fa brands google-scholar >}}](https://scholar.google.com/citations?user=LcANET4AAAAJ&hl=en) - Coral reef ecologist specializing in fish-habitat interactions and reef resilience
 
-My current research focuses on how marine grazers — like Caribbean King Crabs and long-spined sea urchins — can help reduce algae and enhance coral restoration success in the Florida Keys. I integrate field ecology, mariculture, ecological modeling, and social survey methods to understand which strategies work best, and how to communicate their value to the public and managers.
+My dissertation focused on how marine grazers — like Caribbean King Crabs and long-spined sea urchins — can help reduce algae and enhance coral restoration success in the Florida Keys. I integrate field ecology, mariculture, ecological modeling, and social survey methods to understand which strategies work best, and how to communicate their value to the public and managers.
 
 ### Beyond the Dissertation
 

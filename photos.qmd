@@ -10,6 +10,12 @@ Here are some science communication projections I had to privilege to collobrate
 
 ---
 
+#### PhD Dissertation Defense
+
+{{< video https://youtu.be/-RFh100cIfI start="211" width="100%" height="450" >}}
+
+---
+
 ::: {layout-ncol=2}
 
 {{< video https://youtu.be/YRDebP3ltZw width="100%" height="300" >}}

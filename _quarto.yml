@@ -6,6 +6,7 @@ filters:
 website:
   site-url: https://eco-sosa.github.io/Brandon-Sosa.github.io/
   title: "Brandon Sosa"
+  google-analytics: "G-NLG7BJ8PY8"
   favicon: images/favicon.ico
   navbar:
     left:
